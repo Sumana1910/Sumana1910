@@ -13,6 +13,8 @@ I am particularly drawn to the power of data-driven approaches in solving real-w
 
 📫 **Let's connect!**  
 Feel free to explore my repositories, open an issue, or drop me a message [here](https://www.linkedin.com/in/sumana19/). I'm always open to collaboration and learning from others!
+I'm looking for new opportunities in Data or AI. Let's talk!
+📧 1910sumanasarkar@gmail.com
 
 # 💻 Tech Stack
 <!-- Badges from https://github.com/Ileriayo/markdown-badges -->
